@@ -10,9 +10,9 @@ A responsive React QR code generator starter project.
 5. Open the local URL printed by Vite.
 
 ## Before publishing
-- Replace `your-domain.com` in `index.html` and `public/robots.txt` / `public/sitemap.xml`.
+- Replace `qrnova-website.netlify.app` in `index.html` and `public/robots.txt` / `public/sitemap.xml`.
 - Add your real contact and legal pages (About, Contact, Privacy Policy, Terms).
-- Replace `your-domain.com` with your production domain in `index.html`, `public/robots.txt`, and `public/sitemap.xml`, and in each `public/<slug>/index.html` canonical/OG URL.
+- Replace `qrnova-website.netlify.app` with your production domain in `index.html`, `public/robots.txt`, and `public/sitemap.xml`, and in each `public/<slug>/index.html` canonical/OG URL.
 - SEO landing pages are prebuilt static HTML under `public/` for reliable crawlable page content. They link to the React generator at `/#generator`.
 - Submit the sitemap in Google Search Console after deployment and inspect important URLs. Search indexing and rankings are not guaranteed.
 - Verify all QR types and scan tests on multiple devices before printing.
