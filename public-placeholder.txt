@@ -1,0 +1,1 @@
+Move generated sitemap.xml and robots.txt into the public/ folder before deployment.
